@@ -1,0 +1,53 @@
+name: Render Quarto website
+on:
+  push:
+    branches: [main]
+    paths: ['**.qmd', '_quarto.yml', '.github/workflows/render.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: quarto-dev/quarto-actions/setup@v2
+      - uses: r-lib/actions/setup-r@v2
+      - name: Create illustrations
+        shell: Rscript {0}
+        run: |
+          dir.create("images", showWarnings = FALSE)
+          png("images/profile.png", 720, 720)
+          par(mar=rep(0,4), bg="#181229")
+          plot.new()
+          plot.window(c(0,1), c(0,1), xaxs="i", yaxs="i")
+          symbols(.5,.5,circles=.39,inches=FALSE,add=TRUE,bg="#261b41",fg="#a886f9",lwd=3)
+          polygon(c(.15,.35,.49,.58,.65,.85),c(.32,.60,.40,.53,.46,.32),col="#573b83",border=NA)
+          polygon(c(.15,.39,.55,.70,.85),c(.31,.44,.34,.48,.31),col="#392658",border=NA)
+          text(.5,.63,"HR",col="#f9e7ff",cex=5.3,font=2)
+          invisible(dev.off())
+          png("images/camera.png", 900, 560)
+          par(mar=rep(0,4),bg="#211536")
+          plot.new()
+          plot.window(c(0,900),c(0,560),asp=1,xaxs="i",yaxs="i")
+          segments(c(0,0,43),c(470,344,0),c(655,900,900),c(0,0,560),col="#392557",lwd=2)
+          rect(185,125,725,416,col="#382653",border="#bda0fa",lwd=5)
+          rect(255,416,403,454,col="#6a4897",border="#bda0fa",lwd=4)
+          rect(590,340,674,385,col="#edd6ff",border=NA)
+          symbols(445,267,circles=116,inches=FALSE,add=TRUE,bg="#211536",fg="#d4b8ff",lwd=6)
+          symbols(445,267,circles=78,inches=FALSE,add=TRUE,bg="#674b98",fg="#8b6cc3",lwd=4)
+          symbols(420,291,circles=21,inches=FALSE,add=TRUE,bg="#caa6ff",fg=NA)
+          invisible(dev.off())
+      - name: Render and commit the website
+        run: |
+          quarto render
+          touch docs/.nojekyll
+          test -f docs/index.html
+          test -f docs/hobbies.html
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add docs images
+          if ! git diff --cached --quiet; then
+            git commit -m 'Render Quarto website to docs'
+            git push
+          fi
