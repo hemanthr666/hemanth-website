@@ -1,0 +1,51 @@
+[
+  {
+    "objectID": "hobbies.html",
+    "href": "hobbies.html",
+    "title": "Hobbies",
+    "section": "",
+    "text": "I like comparing different sneakers, especially the fit, comfort, and colorways. Clean black pairs are my favorite because they go with almost anything."
+  },
+  {
+    "objectID": "hobbies.html#sneakers",
+    "href": "hobbies.html#sneakers",
+    "title": "Hobbies",
+    "section": "",
+    "text": "I like comparing different sneakers, especially the fit, comfort, and colorways. Clean black pairs are my favorite because they go with almost anything."
+  },
+  {
+    "objectID": "hobbies.html#video-editing",
+    "href": "hobbies.html#video-editing",
+    "title": "Hobbies",
+    "section": "Video editing",
+    "text": "Video editing\nI like turning a long video into a short clip that still makes sense on its own. I enjoy working on the timing and adding a caption that lands at the right moment."
+  },
+  {
+    "objectID": "hobbies.html#photography",
+    "href": "hobbies.html#photography",
+    "title": "Hobbies",
+    "section": "Photography",
+    "text": "Photography\nI like taking photos and experimenting with framing and lighting. I usually look for simple compositions with one clear subject.\n\n\n\nAn illustration of a camera against a violet background"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Hemanth Reddy",
+    "section": "",
+    "text": "I’m a student at the University of Colorado Denver. I enjoy working with data, especially when a simple chart can make a pattern easier to spot."
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Hemanth Reddy",
+    "section": "Skills",
+    "text": "Skills\n\nCleaning and reshaping data for analysis\nMaking charts that communicate a clear point\nUsing Jupyter notebooks to document my work"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Hemanth Reddy",
+    "section": "Education",
+    "text": "Education\n\nUniversity of Colorado Denver\nMATH 3376, Data Wrangling and Visualization\nCoursework and projects using Quarto and Jupyter notebooks"
+  }
+]
