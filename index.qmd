@@ -1,0 +1,29 @@
+---
+title: "Hemanth Reddy"
+image: images/profile.png
+image-alt: "HR monogram with a mountain skyline"
+about:
+  template: trestles
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:hemanth@example.com
+    - icon: github
+      text: GitHub
+      href: https://github.com/
+---
+
+I'm a student at the University of Colorado Denver. I enjoy working with data, especially when a simple chart can make a pattern easier to spot.
+
+## Skills
+
+- Cleaning and reshaping data for analysis
+- Making charts that communicate a clear point
+- Using Jupyter notebooks to document my work
+
+## Education
+
+- University of Colorado Denver
+- MATH 3376, Data Wrangling and Visualization
+- Coursework and projects using Quarto and Jupyter notebooks
+

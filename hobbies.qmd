@@ -1,0 +1,18 @@
+---
+title: Hobbies
+---
+
+## Sneakers
+
+I like comparing different sneakers, especially the fit, comfort, and colorways. Clean black pairs are my favorite because they go with almost anything.
+
+## Video editing
+
+I like turning a long video into a short clip that still makes sense on its own. I enjoy working on the timing and adding a caption that lands at the right moment.
+
+## Photography
+
+I like taking photos and experimenting with framing and lighting. I usually look for simple compositions with one clear subject.
+
+![An illustration of a camera against a violet background](images/camera.png){width=560}
+
